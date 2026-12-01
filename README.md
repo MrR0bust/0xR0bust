@@ -43,6 +43,8 @@ scope → static analysis → normalization → AI red-team review
 - Language-agnostic `review` mode for Rust, Go, TypeScript/JavaScript, Move,
   Cairo, Vyper, Clarity, Tact, Func, and Solidity, with parallel source
   batches.
+- Explicit coverage manifests (`--coverage`) and PR/diff scoping
+  (`--changed-since`) for CI review.
 - Evidence-first: an AI hypothesis stays `NEEDS REVIEW` unless a reviewed
   Foundry test reproduces the impact.
 - Deterministic scope selection, Slither normalization, finding correlation,
