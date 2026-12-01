@@ -47,7 +47,7 @@ scope → static analysis → normalization → AI red-team review
   conservative verdicts, and Markdown/JSON reports.
 - 100+ offline tests; CI across Python 3.10–3.13.
 - Static-only degradation when the AI provider is unavailable.
-- Private repository: `MrR0bust/aegis` (access on request).
+- Private repository: `MrR0bust/AEGIS` (access on request).
 
 ### Security research — cross-chain interoperability
 
