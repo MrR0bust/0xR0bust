@@ -51,6 +51,12 @@ scope → static analysis → normalization → AI red-team review
 
 ### Security research — cross-chain interoperability
 
+| Target / program | Scope | Severity | Status |
+|---|---|---|---|
+| Private cross-chain protocol | EVM contracts, Substrate pallets, Rust consensus clients | Critical → Low | Private — coordinated disclosure pending |
+| Private bug bounty program | Consensus, host accounting, token, header decoding | Critical → Low | Reports drafted; private |
+| Aegis (tooling) | AI-assisted Solidity audit harness | — | Private repository |
+
 Private, pre-disclosure research across EVM contracts, Substrate pallets, and
 Rust consensus clients:
 
@@ -63,6 +69,20 @@ Rust consensus clients:
 - reports and PoCs kept private until coordinated disclosure.
 
 Public write-ups will be added after remediation.
+
+### Private case study access
+
+The full target/contest table, reports, and PoCs are in a private repository.
+To request read-only access:
+
+1. Open a GitHub issue on this repository titled **“Private case study access”**
+   with your GitHub username and purpose.
+2. I’ll invite you as a **read-only collaborator** for a limited period.
+3. Access is under coordinated disclosure; reports and PoCs must not be
+   redistributed or published before remediation.
+
+A repo-scoped read-only deploy key can be provided instead when a full GitHub
+account is not available.
 
 ## Professional Focus
 
