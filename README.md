@@ -1,28 +1,80 @@
 # 👋 Hello, and welcome to my world!
 
-I am a results-driven **Web3 developer** specializing in **smart contract development** and **blockchain security**. I focus on building reliable, secure, and scalable decentralized applications(DApps), with a strong emphasis on writing clean, efficient Solidity code.
+I am a results-driven **Web3 developer and security researcher** specializing in
+**smart contract development** and **blockchain security**. I focus on building
+reliable, secure, and scalable decentralized applications, with a strong
+emphasis on clean, efficient Solidity and evidence-backed security work.
 
-In addition to development, I actively perform **bug hunting and security**, helping identify vulnerabilities and improve the resilience of smart contract systems. I’m passionate about contributing to secure blockchain infrastructure and continuously improving my expertise in DeFi and emerging Web3 technologies.
+In addition to development, I actively perform **bug hunting and security
+research**, helping identify vulnerabilities and improve the resilience of smart
+contract systems. I’m passionate about contributing to secure blockchain
+infrastructure and continuously improving my expertise in DeFi and emerging
+Web3 technologies.
 
 ## Core Competencies
-- Smart Contract Development (Solidity, EVM-based chains)  
-- Smart Contract Testing & Security Analysis  
-- Bug Hunting & Vulnerability Identification  
-- Gas Optimization & Performance Tuning  
-- Code Review & Technical Documentation  
+
+- Smart Contract Development (Solidity, EVM-based chains)
+- Smart Contract Testing & Security Analysis
+- Bug Hunting & Vulnerability Identification
+- Cross-chain / consensus / bridge security review
+- Gas Optimization & Performance Tuning
+- Code Review & Technical Documentation
+- AI-assisted security tooling
 
 ## Technical Skills
-- **Languages:** Solidity, JavaScript, TypeScript  
-- **Frameworks:** Hardhat, Foundry  
-- **Blockchain:** Ethereum, Polygon, BNB Chain, Layer 2 solutions  
+
+- **Languages:** Solidity, Rust, Python, JavaScript, TypeScript
+- **Frameworks:** Foundry, Hardhat
+- **Security tooling:** Slither, Foundry tests, custom audit harnesses
+- **Blockchain:** Ethereum, Polygon, BNB Chain, Layer 2s, Substrate/Polkadot
+  interoperability
+
+## Featured Work
+
+### Aegis — AI-assisted smart-contract audit harness
+
+A Python harness that takes a Solidity project through a repeatable audit
+pipeline:
+
+```
+scope → static analysis → normalization → AI red-team review
+      → correlation → controlled Foundry verification → report
+```
+
+- Evidence-first: an AI hypothesis stays `NEEDS REVIEW` unless a reviewed
+  Foundry test reproduces the impact.
+- Deterministic scope selection, Slither normalization, finding correlation,
+  conservative verdicts, and Markdown/JSON reports.
+- 100+ offline tests; CI across Python 3.10–3.13.
+- Static-only degradation when the AI provider is unavailable.
+- Private repository: `MrR0bust/aegis` (access on request).
+
+### Security research — cross-chain interoperability
+
+Private, pre-disclosure research across EVM contracts, Substrate pallets, and
+Rust consensus clients:
+
+- multiple confirmed findings (critical → low) covering consensus proof
+  verification, host fee/receipt accounting, header decoding, state-machine
+  binding, and token allowance handling;
+- live-deployment revalidation with bytecode/codehash and verified-source
+  checks on mainnet and testnets;
+- controlled Foundry and Rust reproductions;
+- reports and PoCs kept private until coordinated disclosure.
+
+Public write-ups will be added after remediation.
 
 ## Professional Focus
-- Smart contract security and auditing  
-- DeFi protocol development  
-- Building robust and secure blockchain systems  
 
-##Opportunities
-I am open to **collabs, freelance projects, and full-time opportunities** in Web3 development and smart contract security.
+- Smart contract security and auditing
+- Cross-chain protocol and light-client security
+- DeFi protocol development
+- Building robust and secure blockchain systems
+
+## Opportunities
+
+I am open to **collabs, freelance projects, and full-time opportunities** in
+Web3 development and smart contract security.
 
 ---
 💼 *Focused on delivering secure and production-ready blockchain solutions.*
