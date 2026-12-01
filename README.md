@@ -31,20 +31,22 @@ Web3 technologies.
 
 ## Featured Work
 
-### Aegis — AI-assisted smart-contract audit harness
+### Aegis — AI-assisted security review harness
 
-A Python harness that takes a Solidity project through a repeatable audit
-pipeline:
+A Python harness for evidence-backed security review:
 
 ```
 scope → static analysis → normalization → AI red-team review
       → correlation → controlled Foundry verification → report
 ```
 
+- Language-agnostic `review` mode for Rust, Go, TypeScript/JavaScript, Move,
+  Cairo, Vyper, Clarity, Tact, Func, and Solidity, with parallel source
+  batches.
 - Evidence-first: an AI hypothesis stays `NEEDS REVIEW` unless a reviewed
   Foundry test reproduces the impact.
 - Deterministic scope selection, Slither normalization, finding correlation,
-  conservative verdicts, and Markdown/JSON reports.
+  conservative verdicts, and Markdown/JSON/SARIF 2.1.0 reports.
 - 100+ offline tests; CI across Python 3.10–3.13.
 - Static-only degradation when the AI provider is unavailable.
 - Private repository: `MrR0bust/AEGIS` (access on request).
