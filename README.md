@@ -57,7 +57,7 @@ scope → static analysis → normalization → AI red-team review
 |---|---|---|---|
 | Private cross-chain protocol | EVM contracts, Substrate pallets, Rust consensus clients | Critical → Low | Private — coordinated disclosure pending |
 | Private bug bounty program | Consensus, host accounting, token, header decoding | Critical → Low | Reports drafted; private |
-| Aegis (tooling) | AI-assisted Solidity audit harness | — | Private repository |
+| Aegis (tooling) | Multi-language AI review + controlled Solidity verification | — | Private repository |
 
 Private, pre-disclosure research across EVM contracts, Substrate pallets, and
 Rust consensus clients:
