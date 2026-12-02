@@ -10,6 +10,15 @@ One exploit can wipe out a cooperative pool.
 finding `VERIFIED` only when a controlled test reproduces it. It outputs
 Markdown, JSON, and SARIF for CI.
 
+
+## Demo video (4:00)
+
+[Watch the public demo video](video/Aegis-Calabar-2026-Demo.mp4) ·
+[Captions](video/Aegis-Calabar-2026-Demo.srt) ·
+[Poster](video/Aegis-Calabar-2026-Poster.png)
+
+The video is public-safe: synthetic vault, no target names, no exploit details.
+
 ## Public demo
 
 A synthetic cooperative vault with a reentrancy flaw:

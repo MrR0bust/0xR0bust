@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:23,250
+AEGIS: evidence-first AI security for local builders
+
+2
+00:00:23,350 --> 00:00:56,230
+The local trust gap
+
+3
+00:00:56,330 --> 00:01:28,250
+Aegis: an evidence trail, not an AI opinion
+
+4
+00:01:28,350 --> 00:01:59,260
+A cooperative vault, drained in one test
+
+5
+00:01:59,360 --> 00:02:35,600
+What is new in Aegis
+
+6
+00:02:35,700 --> 00:03:11,720
+Six confirmed findings, details private
+
+7
+00:03:11,820 --> 00:03:43,300
+Public first, private after shortlisting
+
+8
+00:03:43,400 --> 00:03:59,840
+Ship safer contracts, without pretending AI is proof
