@@ -48,8 +48,8 @@ scope → static analysis → normalization → AI red-team review
   invariant graph with CEI/privileged-state candidates, consensus quorum-rule
   leads, an adversarial challenge pass, cross-batch
   corroboration/contradiction tracking, stable SARIF fingerprints,
-  fingerprint baselines, and reviewed-target reproduction plans for
-  Rust/Go/TS/Move findings.
+  fingerprint baselines, reviewed-target reproduction plans for Rust/Go/TS/Move
+  findings, and explicit allowlisted execution of those plans.
 - Evidence-first: an AI hypothesis stays `NEEDS REVIEW` unless a reviewed
   Foundry test reproduces the impact.
 - Deterministic scope selection, Slither normalization, finding correlation,
