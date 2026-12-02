@@ -46,7 +46,8 @@ scope → static analysis → normalization → AI red-team review
 - Explicit coverage manifests (`--coverage`), PR/diff scoping
   (`--changed-since`), a heuristic cross-file project map, a structured
   invariant graph with CEI/privileged-state candidates, consensus quorum-rule
-  leads, and an adversarial challenge pass (`--challenge`).
+  leads, an adversarial challenge pass, and cross-batch
+  corroboration/contradiction tracking.
 - Evidence-first: an AI hypothesis stays `NEEDS REVIEW` unless a reviewed
   Foundry test reproduces the impact.
 - Deterministic scope selection, Slither normalization, finding correlation,
