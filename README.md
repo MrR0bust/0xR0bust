@@ -50,7 +50,7 @@ scope → static analysis → normalization → AI red-team review
   corroboration/contradiction tracking, stable SARIF fingerprints,
   fingerprint baselines, reviewed-target reproduction plans for Rust/Go/TS/Move
   findings, and sandboxed allowlisted execution of those plans with explicit
-  timeout and per-run caps.
+  caps, secret scrubbing, and credential masking.
 - Evidence-first: an AI hypothesis stays `NEEDS REVIEW` unless a reviewed
   Foundry test reproduces the impact.
 - Deterministic scope selection, Slither normalization, finding correlation,
