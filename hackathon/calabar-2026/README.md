@@ -49,8 +49,10 @@ Open a GitHub issue titled **“Calabar judge access”** on
 
 See [PUBLIC-SUBMISSION.md](PUBLIC-SUBMISSION.md).
 
-Registration closes **13 December 2026**. First submission: **16 December**.
-Final: **18 December**. Finale: **19 December**.
+Registration closes **13 December 2026** per the organisers' December update.
+First submission: **16 December**. Final: **18 December**. Finale: **19 December**.
+The official conference page still lists the November dates, so confirm the
+current schedule with the organisers before submitting.
 
 Register:
 https://docs.google.com/forms/d/e/1FAIpQLSevRaSqUBoaNh-yGXnjPGoiw5_N0TWKz0HbWIuf00_bTXErWQ/viewform
