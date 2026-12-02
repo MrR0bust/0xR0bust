@@ -110,3 +110,12 @@ Web3 development and smart contract security.
 
 ---
 💼 *Focused on delivering secure and production-ready blockchain solutions.*
+
+## Calabar Build with AI 2026
+
+Aegis is entering the Calabar Build with AI Hackathon (remote): evidence-first AI
+security for local builders. Public demo, hash-only proof, and private
+judge-access process:
+
+[Calabar 2026 project page](hackathon/calabar-2026/README.md)
+
