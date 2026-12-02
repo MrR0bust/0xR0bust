@@ -47,7 +47,8 @@ scope → static analysis → normalization → AI red-team review
   (`--changed-since`), a heuristic cross-file project map, a structured
   invariant graph with CEI/privileged-state candidates, consensus quorum-rule
   leads, an adversarial challenge pass, cross-batch
-  corroboration/contradiction tracking, and stable SARIF fingerprints.
+  corroboration/contradiction tracking, stable SARIF fingerprints, and
+  fingerprint baselines for CI.
 - Evidence-first: an AI hypothesis stays `NEEDS REVIEW` unless a reviewed
   Foundry test reproduces the impact.
 - Deterministic scope selection, Slither normalization, finding correlation,
