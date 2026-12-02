@@ -51,7 +51,7 @@ scope → static analysis → normalization → AI red-team review
   fingerprint baselines, reviewed-target reproduction plans for Rust/Go/TS/Move
   findings, and sandboxed allowlisted execution of those plans with explicit
   caps, secret scrubbing, a minimal read-only sandbox root, and OS resource
-  limits.
+  limits; the BSC quorum finding is pinned by a regression fixture.
 - Evidence-first: an AI hypothesis stays `NEEDS REVIEW` unless a reviewed
   Foundry test reproduces the impact.
 - Deterministic scope selection, Slither normalization, finding correlation,
